@@ -1,0 +1,51 @@
+What is JavaScript?
+A   Java JavaScript is a language that is  used to  go from one page to another page .
+
+Is JavaScript interpreted or compiled?
+JavaScript is  interpreted 
+
+JavaScript and Java are same or not?. Give one example
+
+No JavaScript and Java are not same.
+ex. Car and   Carpet
+Like car and carpet are different like that Java and JavaScript are differnt.
+
+
+
+What are the 5 data types in JavaScript?
+
+Null,Boolean,number,String, and undefined 
+
+What is the difference between var, let, and const?
+Let  It is a block scope.
+Var It is a global scope
+const It is a block scope and cannot change
+
+
+What is the difference between null and undefined?
+
+Null means empty whereas undefined means not defined.
+
+
+
+What is a function in JavaScript?
+function in JavaScript is a function in JavaScript which is used for decreasing the number of lines so that the program look more good.
+What is an arrow function?
+
+
+
+
+What is the DOM?
+DOm is the browser page in which we work. 
+
+Give one example of event listner.
+ex. If we click  a button and than we want to   count the numbers from  1 to 100.
+
+
+
+
+
+
+What is a promise?
+
+If we write async function  than the browser will give us promise like  ok I will do task  but after some time.
